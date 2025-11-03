@@ -1,0 +1,213 @@
+
+[
+  {
+    "id": "wifi-HK1",
+    "name": "Hong Kong Central Library",
+    "latitude": 22.2796,
+    "longitude": 114.1866,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK2",
+    "name": "City Hall Public Library",
+    "latitude": 22.2825,
+    "longitude": 114.162,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK3",
+    "name": "Hong Kong Park Sports Centre",
+    "latitude": 22.277,
+    "longitude": 114.161,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK4",
+    "name": "Queen Elizabeth Stadium",
+    "latitude": 22.273,
+    "longitude": 114.181,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK5",
+    "name": "Sun Yat Sen Memorial Park Swimming Pool",
+    "latitude": 22.288,
+    "longitude": 114.143,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN1",
+    "name": "Kowloon Park Sports Centre",
+    "latitude": 22.301,
+    "longitude": 114.17,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN2",
+    "name": "Hong Kong Cultural Centre",
+    "latitude": 22.294,
+    "longitude": 114.171,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN3",
+    "name": "Tsim Sha Tsui Public Library",
+    "latitude": 22.298,
+    "longitude": 114.175,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN4",
+    "name": "Fa Yuen Street Market",
+    "latitude": 22.3195,
+    "longitude": 114.171,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN5",
+    "name": "Kowloon Public Library",
+    "latitude": 22.316,
+    "longitude": 114.173,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT1",
+    "name": "Sha Tin Town Hall",
+    "latitude": 22.381,
+    "longitude": 114.188,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT2",
+    "name": "Tsuen Wan Town Hall",
+    "latitude": 22.368,
+    "longitude": 114.113,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT3",
+    "name": "Tuen Mun Public Library",
+    "latitude": 22.392,
+    "longitude": 113.977,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT4",
+    "name": "Tai Po Hui Sports Centre",
+    "latitude": 22.449,
+    "longitude": 114.167,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT5",
+    "name": "Yuen Long Theatre",
+    "latitude": 22.445,
+    "longitude": 114.035,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-IS1",
+    "name": "Cheung Chau Public Library",
+    "latitude": 22.209,
+    "longitude": 114.029,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-IS2",
+    "name": "Mui Wo Public Library",
+    "latitude": 22.266,
+    "longitude": 114.0,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-IS3",
+    "name": "Hong Kong International Airport",
+    "latitude": 22.308,
+    "longitude": 113.918,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK6",
+    "name": "Hong Kong Convention and Exhibition Centre",
+    "latitude": 22.283,
+    "longitude": 114.172,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN6",
+    "name": "West Kowloon Cultural District",
+    "latitude": 22.302,
+    "longitude": 114.16,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK7",
+    "name": "IFC Mall",
+    "latitude": 22.285,
+    "longitude": 114.159,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN7",
+    "name": "Elements Mall",
+    "latitude": 22.305,
+    "longitude": 114.16,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK8",
+    "name": "Times Square",
+    "latitude": 22.278,
+    "longitude": 114.182,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN8",
+    "name": "Festival Walk",
+    "latitude": 22.337,
+    "longitude": 114.175,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT6",
+    "name": "New Town Plaza",
+    "latitude": 22.381,
+    "longitude": 114.19,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK9",
+    "name": "Pacific Place",
+    "latitude": 22.278,
+    "longitude": 114.165,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN9",
+    "name": "Harbour City",
+    "latitude": 22.296,
+    "longitude": 114.167,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-NT7",
+    "name": "Citygate Outlets",
+    "latitude": 22.29,
+    "longitude": 113.94,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-HK10",
+    "name": "Hong Kong-Macau Ferry Terminal",
+    "latitude": 22.288,
+    "longitude": 114.152,
+    "category": "wifi"
+  },
+  {
+    "id": "wifi-KLN10",
+    "name": "China Ferry Terminal",
+    "latitude": 22.301,
+    "longitude": 114.167,
+    "category": "wifi"
+  }
+]

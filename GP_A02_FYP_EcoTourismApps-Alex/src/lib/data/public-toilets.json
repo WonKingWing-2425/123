@@ -1,0 +1,213 @@
+
+[
+  {
+    "id": "pt-HK1",
+    "name": "Aberdeen Market Public Toilet",
+    "latitude": 22.2476,
+    "longitude": 114.154,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK2",
+    "name": "Ap Lei Chau Market Public Toilet",
+    "latitude": 22.2435,
+    "longitude": 114.155,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK3",
+    "name": "Causeway Bay Market Public Toilet",
+    "latitude": 22.28,
+    "longitude": 114.185,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK4",
+    "name": "Central Market Public Toilet",
+    "latitude": 22.283,
+    "longitude": 114.157,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK5",
+    "name": "Chai Wan Market Public Toilet",
+    "latitude": 22.264,
+    "longitude": 114.237,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN1",
+    "name": "Fa Yuen Street Market Public Toilet",
+    "latitude": 22.3195,
+    "longitude": 114.171,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN2",
+    "name": "Hung Hom Market Public Toilet",
+    "latitude": 22.307,
+    "longitude": 114.188,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN3",
+    "name": "Java Road Market Public Toilet",
+    "latitude": 22.29,
+    "longitude": 114.198,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN4",
+    "name": "Kowloon City Market Public Toilet",
+    "latitude": 22.328,
+    "longitude": 114.188,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN5",
+    "name": "Kwun Tong Market Public Toilet",
+    "latitude": 22.313,
+    "longitude": 114.225,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT1",
+    "name": "Luen Wo Hui Market Public Toilet",
+    "latitude": 22.493,
+    "longitude": 114.135,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT2",
+    "name": "Sai Kung Market Public Toilet",
+    "latitude": 22.383,
+    "longitude": 114.271,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT3",
+    "name": "Sha Tin Market Public Toilet",
+    "latitude": 22.382,
+    "longitude": 114.19,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT4",
+    "name": "Tai Po Hui Market Public Toilet",
+    "latitude": 22.449,
+    "longitude": 114.167,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT5",
+    "name": "Tsuen Wan Market Public Toilet",
+    "latitude": 22.372,
+    "longitude": 114.114,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK6",
+    "name": "Shek Tong Tsui Market Public Toilet",
+    "latitude": 22.2855,
+    "longitude": 114.138,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK7",
+    "name": "Wan Chai Market Public Toilet",
+    "latitude": 22.277,
+    "longitude": 114.173,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK8",
+    "name": "North Point Ferry Pier Public Toilet",
+    "latitude": 22.292,
+    "longitude": 114.201,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN6",
+    "name": "Sham Shui Po Ferry Pier Public Toilet",
+    "latitude": 22.328,
+    "longitude": 114.155,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN7",
+    "name": "To Kwa Wan Market Public Toilet",
+    "latitude": 22.319,
+    "longitude": 114.19,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN8",
+    "name": "Yau Ma Tei Market Public Toilet",
+    "latitude": 22.311,
+    "longitude": 114.169,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT6",
+    "name": "Cheung Chau Ferry Pier Public Toilet",
+    "latitude": 22.209,
+    "longitude": 114.028,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT7",
+    "name": "Mui Wo Ferry Pier Public Toilet",
+    "latitude": 22.265,
+    "longitude": 113.999,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT8",
+    "name": "Tai O Bus Terminus Public Toilet",
+    "latitude": 22.255,
+    "longitude": 113.862,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT9",
+    "name": "Tuen Mun Ferry Pier Public Toilet",
+    "latitude": 22.373,
+    "longitude": 113.97,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-NT10",
+    "name": "Yuen Long West Rail Station Public Toilet",
+    "latitude": 22.445,
+    "longitude": 114.029,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-IS1",
+    "name": "Discovery Bay Pier Public Toilet",
+    "latitude": 22.293,
+    "longitude": 114.015,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-IS2",
+    "name": "Sok Kwu Wan Pier Public Toilet",
+    "latitude": 22.203,
+    "longitude": 114.133,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-HK9",
+    "name": "Stanley Plaza Public Toilet",
+    "latitude": 22.217,
+    "longitude": 114.21,
+    "category": "toilets"
+  },
+  {
+    "id": "pt-KLN9",
+    "name": "Tsim Sha Tsui Ferry Pier Public Toilet",
+    "latitude": 22.294,
+    "longitude": 114.169,
+    "category": "toilets"
+  }
+]

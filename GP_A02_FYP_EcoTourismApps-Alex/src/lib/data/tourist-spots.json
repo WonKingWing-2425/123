@@ -1,0 +1,381 @@
+
+[
+  {
+    "id": "ts-Aberdeen Country Park",
+    "name": "Aberdeen Country Park",
+    "latitude": 22.257799,
+    "longitude": 114.166418,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Avenue of Stars",
+    "name": "Avenue of Stars",
+    "latitude": 22.293297,
+    "longitude": 114.172967,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Cheung Chau",
+    "name": "Cheung Chau",
+    "latitude": 22.20935,
+    "longitude": 114.0284,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Clock Tower",
+    "name": "Clock Tower",
+    "latitude": 22.29352,
+    "longitude": 114.16938,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Golden Bauhinia Square",
+    "name": "Golden Bauhinia Square",
+    "latitude": 22.28312,
+    "longitude": 114.17226,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Hong Kong Disneyland",
+    "name": "Hong Kong Disneyland",
+    "latitude": 22.3129,
+    "longitude": 114.0413,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Hong Kong Park",
+    "name": "Hong Kong Park",
+    "latitude": 22.2783,
+    "longitude": 114.1609,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Hong Kong Wetland Park",
+    "name": "Hong Kong Wetland Park",
+    "latitude": 22.4688,
+    "longitude": 114.0076,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Kowloon Park",
+    "name": "Kowloon Park",
+    "latitude": 22.3005,
+    "longitude": 114.1699,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Ladies' Market",
+    "name": "Ladies' Market",
+    "latitude": 22.318,
+    "longitude": 114.1699,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Lantau Island",
+    "name": "Lantau Island",
+    "latitude": 22.26,
+    "longitude": 113.95,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Man Mo Temple",
+    "name": "Man Mo Temple",
+    "latitude": 22.2842,
+    "longitude": 114.1506,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Ngong Ping 360",
+    "name": "Ngong Ping 360",
+    "latitude": 22.2541,
+    "longitude": 113.9015,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Ocean Park",
+    "name": "Ocean Park",
+    "latitude": 22.2464,
+    "longitude": 114.1755,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Po Lin Monastery",
+    "name": "Po Lin Monastery",
+    "latitude": 22.2539,
+    "longitude": 113.905,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Repulse Bay",
+    "name": "Repulse Bay",
+    "latitude": 22.2359,
+    "longitude": 114.1953,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Sik Sik Yuen Wong Tai Sin Temple",
+    "name": "Sik Sik Yuen Wong Tai Sin Temple",
+    "latitude": 22.3426,
+    "longitude": 114.1923,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Stanley Market",
+    "name": "Stanley Market",
+    "latitude": 22.2184,
+    "longitude": 114.2125,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Tai O",
+    "name": "Tai O",
+    "latitude": 22.254,
+    "longitude": 113.8625,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Temple Street Night Market",
+    "name": "Temple Street Night Market",
+    "latitude": 22.3048,
+    "longitude": 114.1703,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Ten Thousand Buddhas Monastery",
+    "name": "Ten Thousand Buddhas Monastery",
+    "latitude": 22.3878,
+    "longitude": 114.182,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-The Big Buddha",
+    "name": "The Big Buddha",
+    "latitude": 22.254,
+    "longitude": 113.905,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Tsim Sha Tsui Promenade",
+    "name": "Tsim Sha Tsui Promenade",
+    "latitude": 22.2925,
+    "longitude": 114.1738,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Victoria Harbour",
+    "name": "Victoria Harbour",
+    "latitude": 22.2868,
+    "longitude": 114.17,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Victoria Park",
+    "name": "Victoria Park",
+    "latitude": 22.2818,
+    "longitude": 114.1873,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Victoria Peak",
+    "name": "Victoria Peak",
+    "latitude": 22.2759,
+    "longitude": 114.1455,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Cat Street (Upper Lascar Row)",
+    "name": "Cat Street (Upper Lascar Row)",
+    "latitude": 22.28424,
+    "longitude": 114.1488,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Chi Lin Nunnery",
+    "name": "Chi Lin Nunnery",
+    "latitude": 22.3397,
+    "longitude": 114.2045,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Dragon's Back",
+    "name": "Dragon's Back",
+    "latitude": 22.2415,
+    "longitude": 114.237,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Flagstaff House Museum of Tea Ware",
+    "name": "Flagstaff House Museum of Tea Ware",
+    "latitude": 22.2787,
+    "longitude": 114.1625,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Flower Market",
+    "name": "Flower Market",
+    "latitude": 22.3248,
+    "longitude": 114.1723,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Goldfish Market",
+    "name": "Goldfish Market",
+    "latitude": 22.321,
+    "longitude": 114.1706,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Happy Valley Racecourse",
+    "name": "Happy Valley Racecourse",
+    "latitude": 22.2713,
+    "longitude": 114.1824,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Hong Kong Museum of History",
+    "name": "Hong Kong Museum of History",
+    "latitude": 22.3017,
+    "longitude": 114.1764,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Hong Kong Science Museum",
+    "name": "Hong Kong Science Museum",
+    "latitude": 22.3013,
+    "longitude": 114.1772,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Hong Kong Space Museum",
+    "name": "Hong Kong Space Museum",
+    "latitude": 22.2942,
+    "longitude": 114.172,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Jade Market",
+    "name": "Jade Market",
+    "latitude": 22.3082,
+    "longitude": 114.1704,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Kam Tin Tree House",
+    "name": "Kam Tin Tree House",
+    "latitude": 22.4439,
+    "longitude": 114.0601,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Lam Tsuen Wishing Trees",
+    "name": "Lam Tsuen Wishing Trees",
+    "latitude": 22.4533,
+    "longitude": 114.1189,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Lion Rock",
+    "name": "Lion Rock",
+    "latitude": 22.3551,
+    "longitude": 114.1873,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Lamma Island",
+    "name": "Lamma Island",
+    "latitude": 22.2206,
+    "longitude": 114.1206,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-M+",
+    "name": "M+",
+    "latitude": 22.303,
+    "longitude": 114.1595,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Peak Tram",
+    "name": "Peak Tram",
+    "latitude": 22.277,
+    "longitude": 114.1611,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Ping Shan Heritage Trail",
+    "name": "Ping Shan Heritage Trail",
+    "latitude": 22.445,
+    "longitude": 114.008,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-PMQ",
+    "name": "PMQ",
+    "latitude": 22.2837,
+    "longitude": 114.151,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Sai Kung",
+    "name": "Sai Kung",
+    "latitude": 22.3813,
+    "longitude": 114.271,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Sam Tung Uk Museum",
+    "name": "Sam Tung Uk Museum",
+    "latitude": 22.3732,
+    "longitude": 114.1166,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Shek O",
+    "name": "Shek O",
+    "latitude": 22.2312,
+    "longitude": 114.2501,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-SoHo, Central",
+    "name": "SoHo, Central",
+    "latitude": 22.2818,
+    "longitude": 114.1539,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Star Ferry",
+    "name": "Star Ferry",
+    "latitude": 22.2938,
+    "longitude": 114.1687,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Tai Kwun",
+    "name": "Tai Kwun",
+    "latitude": 22.2825,
+    "longitude": 114.154,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Tai Mo Shan",
+    "name": "Tai Mo Shan",
+    "latitude": 22.4116,
+    "longitude": 114.1204,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-sky100 Hong Kong Observation Deck",
+    "name": "sky100 Hong Kong Observation Deck",
+    "latitude": 22.3035,
+    "longitude": 114.16,
+    "category": "touristSpots"
+  },
+  {
+    "id": "ts-Wisdom Path",
+    "name": "Wisdom Path",
+    "latitude": 22.251,
+    "longitude": 113.904,
+    "category": "touristSpots"
+  }
+]
